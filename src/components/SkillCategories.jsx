@@ -1,4 +1,4 @@
-import React from "react";
+import PropTypes from "prop-types";
 import { categories } from "../constants";
 import { motion } from "framer-motion";
 
@@ -12,6 +12,11 @@ const SkillCategory = ({ title, skills }) => (
   </ul>
  </motion.div>
 );
+
+SkillCategory.propTypes = {
+ title: PropTypes.string.isRequired,
+ skills: PropTypes.arrayOf(PropTypes.string).isRequired,
+};
 
 const SkillCategories = () => (
  <div className=" pb-8 lg:mb-15 ">

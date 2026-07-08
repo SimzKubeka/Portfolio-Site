@@ -23,9 +23,9 @@ const Hero = () => {
       <motion.h1 variants={container(0)} initial="hidden" animate='show' className="text-6xl font-thin tracking-tighter pb-16 lg:mt-16 lg:text-8xl italic">
        Sims Kubeka
       </motion.h1>
-      <motion.span variants={container(0.5)} initial="hidden" animate='show' className=" bg-gradient-to-r from-pink-300 via-slate-400 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent">
-       Senior Front-End Specialist | <br />
-       Intermediate Full-Stack Developer{" "}
+      <motion.span variants={container(0.5)} initial="hidden" animate='show' className=" bg-gradient-to-r from-cyan-300 via-slate-300 to-emerald-300 bg-clip-text text-3xl tracking-tight text-transparent sm:text-4xl">
+       Senior Web Engineer | <br />
+       React, Next.js & TypeScript{" "}
       </motion.span>
       <motion.p variants={container(1)} initial="hidden" animate='show' className="my-2 max-w-xl py-4 font-light tracking-tighter">
        {HERO_CONTENT}

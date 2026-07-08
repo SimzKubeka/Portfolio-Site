@@ -1,8 +1,8 @@
-import React from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import AboutUs from "./components/AboutUs";
 import Technologies from "./components/Technologies";
+import AiSection from "./components/AiSection";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import ContactUs from "./components/ContactUs";
@@ -21,6 +21,7 @@ const App = () => {
     <Hero />
     <AboutUs />
     <Technologies />
+    <AiSection />
     <Experience />
     <Projects />
     <ContactUs />

@@ -3,79 +3,135 @@ import project2 from "../assets/projects/project-2.jpg";
 import project3 from "../assets/projects/project-3.jpg";
 import project4 from "../assets/projects/project-4.jpg";
 
-export const HERO_CONTENT = `Based in the vibrant city of Johannesburg, South Africa, I am an ardent full-stack developer with a profound passion for front-end technologies. My journey in development is a quest for the perfect synergy between form and function, where aesthetics meet seamless performance. Over the past five years, I've dedicated myself to mastering the craft of creating visually stunning and responsive web applications with tools like React and Next.js. While I possess robust back-end skills in Node.js, Express.js, and MongoDB, my true calling lies in the front-end realm, where I transform complex concepts into intuitive and engaging user interfaces. My mission is to craft innovative solutions that transcend mere functionality, driving business growth and enriching the human experience through exceptional design and elegance.`;
+export const HERO_CONTENT = `Based in Johannesburg, South Africa, I build modern web products with React, Next.js, TypeScript, and practical full-stack thinking. My work sits between frontend architecture, product-minded engineering, maintainable systems, and user-focused delivery. I enjoy turning rough ideas into working software, improving engineering standards, and using AI-assisted workflows to move faster without losing ownership of the craft.`;
 
-export const ABOUT_TEXT = `I am a dedicated and versatile full-stack developer with a profound passion for creating efficient and user-friendly web applications. With 5 years of professional experience, I have navigated a diverse array of technologies, including React.js, Next.js, Node.js, Express.js, and MongoDB. My journey in web development began with a deep curiosity about how things work, evolving into a career defined by a relentless pursuit of knowledge and adaptability to new challenges. Thriving in collaborative environments, I find immense satisfaction in solving complex problems and delivering high-quality solutions. Beyond the realm of coding, I maintain an active lifestyle, whether by hitting the gym or embarking on a hike. My enthusiasm for exploration extends to the latest AI tools and technologies, and I channel my creativity into the kitchen, where I embrace my role as my own master chef.`;
+export const ABOUT_TEXT = [
+  `I am a Senior Web Engineer with over six years of experience across enterprise web platforms, e-commerce systems, dashboards, and full-stack delivery. I care about clear architecture, reusable components, strong delivery habits, and interfaces that feel good to use.`,
+  `My strongest work happens where engineering meets product thinking. I enjoy taking a rough problem, breaking it into a practical system, and turning it into software that people can actually use. That means thinking about user experience, maintainability, performance, team standards, and the boring details that keep a product healthy after launch.`,
+  `I have worked across React, Next.js, TypeScript, Node.js, Java, Spring Boot, Shopify Liquid, cloud tooling, API integrations, and component systems. Recently, I have also been building more intentionally with AI-assisted development workflows, using AI as a thinking partner for planning, prototyping, documentation, and faster product iteration.`,
+  `Outside the code, I bring the same builder mindset into family systems, cooking, leadership, and long-term product ideas. I am drawn to useful systems: tools that reduce friction, create clarity, and help people move from intention to action.`
+];
+
+export const AI_FOCUS = [
+  {
+    title: "AI-Assisted Development",
+    description:
+      "Using AI tools to accelerate planning, implementation, debugging, documentation, and code review while keeping technical judgment and ownership in the loop.",
+  },
+  {
+    title: "Workflow Automation",
+    description:
+      "Building small systems that reduce repetitive work, organise information, and turn scattered inputs into clear next actions.",
+  },
+  {
+    title: "Product Prototyping",
+    description:
+      "Moving from rough ideas to testable interfaces quickly with Next.js, TypeScript, structured prompts, and practical product thinking.",
+  },
+  {
+    title: "AI-Enabled Projects",
+    description:
+      "Exploring tools like Job Snipper, second-brain workflows, document generation, and personal operating systems powered by AI-assisted patterns.",
+  },
+];
+
+export const CERTIFICATIONS = [
+  {
+    title: "AWS Certified Cloud Practitioner",
+    status: "Badge",
+    detail: "Foundational cloud fluency across AWS services, architecture concepts, security, pricing, and support.",
+  },
+  {
+    title: "CCA-F",
+    status: "Coming Soon",
+    detail: "Cloud certification in progress.",
+  },
+];
 
 export const categories = [
   {
     title: "Front-End",
-    skills: [ "Material UI", "Tailwind", "Bootstrap"]
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"]
   },
   {
     title: "Back-End",
-    skills: ["FastAPI", "Python", "Java"]
+    skills: ["Node.js", "Express", "Java", "Spring Boot"]
   },
   {
     title: "Databases",
-    skills: [ "MySQL", "SQLite", "SQL Server"]
+    skills: ["MongoDB", "MySQL", "MSSQL", "BigQuery"]
   },
   {
     title: "Other",
-    skills: [ "Webpack",  "AWS", "Docker"]
+    skills: ["Azure", "AWS", "Storybook", "AI Workflows"]
   }
 ];
 
 export const EXPERIENCES = [
   {
-    year: "October 2023 - Present",
-    role: "Senior Front-end Engineer",
+    year: "February 2025 - Present",
+    role: "Senior Web Engineer",
+    company: "MultiChoice",
+    description: `Driving enterprise-grade web application development across a large digital ecosystem using Next.js, React, TypeScript, Azure, and modern frontend tooling. Leading frontend architecture decisions, establishing engineering standards, improving scalability and maintainability, and partnering with backend, DevOps, product, and design teams to deliver secure, reliable customer-facing platforms.`,
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Azure",
+      "Frontend Architecture"
+    ],
+  },
+  {
+    year: "July 2026 - Incoming",
+    role: "Senior Engineer",
+    company: "Sun International",
+    description: `Starting Monday, 13 July 2026 as a Senior Engineer, bringing enterprise frontend, full-stack delivery, technical leadership, and modern web engineering experience into Sun International's digital environment.`,
+    technologies: [
+      "Senior Engineering",
+      "React",
+      "TypeScript",
+      "Cloud",
+      "Product Delivery"
+    ],
+  },
+  {
+    year: "October 2023 - February 2025",
+    role: "Senior Frontend Engineer",
     company: "Rentoza",
-    description: `As a Senior Frontend Engineer at Rentoza, I oversaw the creation of sophisticated e-commerce applications in React, TypeScript, and Next.js. I streamlined processes, guided, and trained juniors, and integrated Amazon Web Services (AWS) and BigQuery to improve project scalability. My key contributions include automating product database transfers and pioneering thorough cross-platform testing and validation. Working with UX designers using Figma, I ensured high-quality, user-centric interfaces. Notably, I oversaw the introduction of a new storefront, designing its architecture and guiding the team to meet tight constraints, demonstrating my leadership and technical expertise.`,
+    description: `Led frontend development for advanced e-commerce platforms using React, TypeScript, Next.js, and Shopify Liquid. Improved delivery processes, mentored junior developers, introduced Storybook for component governance, supported AWS and BigQuery integrations, and helped launch a new storefront under tight timelines.`,
     technologies: [
       "React",
       "TypeScript",
+      "Next.js",
       "Shopify",
       "AWS",
-      "GCP"
+      "BigQuery"
     ],
   },
   {
     year: "March 2019 - October 2023",
     role: "Full-stack Developer",
     company: "FuellTech Systems",
-    description: `At FuellTech Systems, I was trusted to create/design new web interfaces, layouts, and site designs for a variety of clients in addition to transforming legacy code into reusable code components. I've also built websites, portals, and large-scale web applications for both complex and simple projects, demonstrating the technology we employ to customers. I've also created demo websites for new clients. I worked on projects that required API interaction with various providers, cloud computing and automation, cloud programs and functionalities, and back-end integration. One of my tasks was to ensure the quality of produced websites, including the validation of pages and links.`,
+    description: `Developed and modernised web applications for diverse clients using Java, Spring Boot, JSP, APIs, and reusable component libraries. Built portals, interfaces, demo solutions, and large-scale web systems while supporting legacy transformation, API integrations, cloud initiatives, automation work, and quality assurance.`,
     technologies: [
-      "HTML",
-      "CSS",
       "JavaScript",
+      "Java",
+      "Spring Boot",
       "Node.js",
-      "API",
-      "Cloud Computing"
+      "APIs",
+      "Cloud"
     ],
   },
   {
     year: "November 2018 - April 2019",
     role: "Technical Consultant",
     company: "Zevoli Consulting",
-    description: `During my time at Zevoli, I've provided technical advice and assistance to the team working on their latest development project (OneLinkage). I helped compile numerous deliverables while also overseeing the explanation of the software environment, its components, and structure to non-technical team members so that they could comprehend its potential.`,
+    description: `Provided technical input on the OneLinkage project, supported .NET MVC solution delivery, managed tasks through Jira, and helped translate complex system concepts for non-technical stakeholders.`,
     technologies: [
       "Technical Consulting",
       "Jira",
-      "Python",
-      "AWS"
-    ],
-  },
-  {
-    year: "November 2018 - December 2018",
-    role: "Data Capturer",
-    company: "Department of Education",
-    description: `Whilst employed here; I was tasked with the responsibility of capturing and classifying all the results and raw data for the matric examinations. During this time, I developed a proficiency in Microsoft Office and further developed my quality testing, creative problem solving and adaptability skills.`,
-    technologies: [
-      "Microsoft Office",
-      "Data Entry",
-      "Quality Testing",
-      "Creative Problem Solving"
+      ".NET MVC",
+      "Stakeholder Communication"
     ],
   }
 ];
@@ -83,59 +139,65 @@ export const EXPERIENCES = [
 
 export const PROJECTS = [
  {
-  title: "E-Commerce Website",
+  title: "Job Snipper",
   image: project1,
   description:
-   "A fully functional e-commerce website with features like product listing, shopping cart, and user authentication.",
+   "AI-assisted job application workflow tool built with Next.js and TypeScript, including OpenAI integration and PDF generation.",
   technologies: [
-   "HTML",
-   "CSS",
-   "React",
-   "Node.js",
-   "MongoDB",
+   "Next.js",
+   "TypeScript",
+   "OpenAI",
+   "PDF",
+   "Tailwind",
   ],
+  github: "https://github.com/SimzKubeka/job_snipper",
  },
  {
-  title: "Task Management App",
+  title: "Sim2Serve",
   image: project2,
   description:
-   "An application for managing tasks and projects, with features such as task creation, assignment, and progress tracking.",
+   "Mobile-responsive digital bookstore with product listings, detail views, shopping-cart behaviour, and genre filtering.",
   technologies: [
-   "HTML",
-   "CSS",
-   "Angular",
-   "Firebase",
+   "Next.js",
+   "React",
+   "TypeScript",
+   "Tailwind",
   ],
+  github: "https://github.com/SimzKubeka/sim2serve",
+  live: "https://sim2serve.vercel.app",
  },
  {
-  title: "Portfolio Website",
+  title: "Interview Assessment Dashboard",
   image: project3,
   description:
-   "A personal portfolio website showcasing projects, skills, and contact information.",
+   "Assessment dashboard application using modern forms, validation, charting, and clean product UI patterns.",
   technologies: [
-   "HTML",
-   "CSS",
-   "React",
-   "Bootstrap",
+   "Next.js",
+   "TypeScript",
+   "Chart.js",
+   "Zod",
   ],
+  github: "https://github.com/SimzKubeka/interview_ass",
+  live: "https://bluegrass-assessment.vercel.app",
  },
  {
-  title: "Blogging Platform",
+  title: "Portfolio Site",
   image: project4,
   description:
-   "A platform for creating and publishing blog posts, with features like rich text editing, commenting, and user profiles.",
+   "Personal portfolio site showcasing projects, experience, motion UI, and responsive frontend implementation.",
   technologies: [
-   "HTML",
-   "CSS",
-   "Next.js",
-   "Express",
-   "mySQL",
+   "React",
+   "Vite",
+   "Tailwind",
+   "Framer Motion",
   ],
+  github: "https://github.com/SimzKubeka/Portfolio-Site",
+  live: "https://sims-kubeka-site.vercel.app",
  },
 ];
 
 export const CONTACT = {
- address: "5 Amandel Street, Johannesburg, Gauteng, South Africa",
+ location: "Johannesburg, South Africa",
  phoneNo: "(+27)79 933 2336 ",
  email: "sims.kubeka96@gmail.com",
 };

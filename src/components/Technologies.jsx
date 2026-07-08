@@ -1,4 +1,3 @@
-import React from "react";
 import { RiReactjsLine,RiJavascriptFill  } from "react-icons/ri";
 import { TbBrandNextjs } from "react-icons/tb";
 import { SiMongodb, SiExpress  } from "react-icons/si";
@@ -6,6 +5,7 @@ import { FaNodeJs } from "react-icons/fa";
 import { BiLogoTypescript } from "react-icons/bi";
 import { motion } from "framer-motion"
 import SkillCategories from "./SkillCategories";
+import Certifications from "./Certifications";
 
 const iconVariants = (duration)=>({
   intial: {y:-10},
@@ -51,6 +51,7 @@ const Technologies = () => {
       </motion.div>
     </motion.div>
     <SkillCategories />
+    <Certifications />
   </div>
  );
 };
