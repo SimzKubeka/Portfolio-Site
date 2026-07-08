@@ -1,4 +1,3 @@
-import React from "react";
 import { EXPERIENCES } from "../constants";
 import { motion } from "framer-motion";
 
@@ -29,7 +28,7 @@ const Experience = () => {
        {experience.technologies.map((tech, index) => (
         <span
          key={index}
-         className="rounded bg-neutral-900 text-purple-800 px-2 py-1 text-sm mt-4 mr-2 font-medium"
+         className="rounded bg-neutral-900 text-cyan-300 px-2 py-1 text-sm mt-4 mr-2 font-medium"
         >
          {tech}
         </span>

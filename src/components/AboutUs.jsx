@@ -21,9 +21,13 @@ const AboutUs = () => {
     </motion.div>
     <motion.div whileInView={{x:0, opacity:1}} initial={{x:100, opacity:0}} transition={{duration:0.5}} className="w-full lg:w-1/2">
      <div className="flex flex-col items-center lg:items-start">
-      <p className="my-2 max-w-xl pt-10 pb-4 font-light tracking-tighter">
-        {ABOUT_TEXT}
-      </p>
+      <div className="my-2 max-w-xl pt-10 pb-4">
+       {ABOUT_TEXT.map((paragraph) => (
+        <p key={paragraph} className="mb-5 font-light leading-8 tracking-tighter text-neutral-300">
+         {paragraph}
+        </p>
+       ))}
+      </div>
      </div>
     </motion.div>
    </div>
