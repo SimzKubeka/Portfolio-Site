@@ -14,7 +14,7 @@ npm run lint
 npm run build    # outputs dist/
 ```
 
-Stack: React 18, Vite, Tailwind CSS 3, Framer Motion (only for the in-view and reduced-motion hooks). Fonts are self-hosted through Fontsource.
+Stack: React 18, Vite, Tailwind CSS 3, Framer Motion (pane drop-in and scroll motion, reduced-motion handling). Fonts are self-hosted through Fontsource.
 
 ## Where things live
 
