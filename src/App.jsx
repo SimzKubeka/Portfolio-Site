@@ -55,7 +55,7 @@ const App = () => {
       href={CV_URL}
       download
       aria-label={`Download CV (${CV_META})`}
-      className="on-cobalt fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 bg-cobalt px-4 py-3 font-mono text-sm font-medium uppercase tracking-wider text-white no-underline shadow-[0_8px_24px_rgba(0,0,0,0.35)] transition-colors hover:bg-cobalt-deep lg:bottom-auto lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:px-3 lg:py-5 lg:[writing-mode:vertical-rl]"
+      className="on-cobalt print:hidden fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 bg-cobalt px-4 py-3 font-mono text-sm font-medium uppercase tracking-wider text-white no-underline shadow-[0_8px_24px_rgba(0,0,0,0.35)] transition-colors hover:bg-cobalt-deep lg:bottom-auto lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:px-3 lg:py-5 lg:[writing-mode:vertical-rl]"
     >
       <LuDownload aria-hidden="true" className="h-4 w-4 lg:rotate-90" />
       Download CV
@@ -88,7 +88,7 @@ const App = () => {
         </nav>
       </header>
 
-      <main id="main" className="grid gap-[10px] pb-[10px] sm:gap-[14px] sm:pb-[14px]">
+      <main id="main" tabIndex={-1} className="grid outline-none gap-[10px] pb-[10px] sm:gap-[14px] sm:pb-[14px]">
         <Wall />
         <About />
         <Work />

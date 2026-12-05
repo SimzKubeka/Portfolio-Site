@@ -78,3 +78,13 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Motion starts panes hidden and reveals them on scroll. On paper nothing scrolls,
+   so show everything in its final place. */
+@media print {
+  .pane,
+  .pane * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

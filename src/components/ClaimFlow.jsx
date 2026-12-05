@@ -21,6 +21,11 @@ const ClaimFlow = () => {
   const [playing, setPlaying] = useState(true);
   const running = playing && !reduce && ticks < STEPS * PASSES;
 
+  // When the walk ends or is paused, clear the highlight so no single box reads as "the result".
+  useEffect(() => {
+    if (!running) setStep(-1);
+  }, [running]);
+
   useEffect(() => {
     if (!inView || !running) return undefined;
     const id = setInterval(() => {
