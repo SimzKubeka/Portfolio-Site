@@ -1,18 +1,20 @@
+import Pane from "./Pane";
 import { EXPERIENCE } from "../content";
 
 const Experience = () => (
   <section id="experience" aria-labelledby="experience-title" className="wall">
-    <div className="pane">
+    <Pane>
       <h2 id="experience-title" className="font-display text-4xl font-extrabold tracking-[-0.02em] sm:text-5xl">
         Experience
       </h2>
-    </div>
+    </Pane>
     {EXPERIENCE.map((job) => (
-      <article
+      <Pane
+        as="article"
         key={job.id}
         id={job.id}
         aria-labelledby={`${job.id}-title`}
-        className="pane grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] lg:gap-12"
+        className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] lg:gap-12"
       >
         <header>
           <h3 id={`${job.id}-title`} className="font-display text-2xl font-bold leading-tight sm:text-3xl">
@@ -40,7 +42,7 @@ const Experience = () => (
             ))}
           </ul>
         </div>
-      </article>
+      </Pane>
     ))}
   </section>
 );

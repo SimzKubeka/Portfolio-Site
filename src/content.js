@@ -15,6 +15,22 @@ export const PERSON = {
     "8+ years building software end to end in TypeScript and Node.js, working close to stakeholders from discovery to release and deploying to AWS and Azure.",
 };
 
+// Confirmed by Sims in chat (Dec 2026). Keep family details to "dad of two".
+export const ABOUT = {
+  lede: "Engineer by trade. Dad, chef and brewer the rest of the time.",
+  body: [
+    "I'm a dad of two.",
+    "I hold a diploma in culinary arts and was a contestant on MasterChef South Africa, Season 4. Being in the kitchen is still where a lot of my free time goes.",
+    "I also brew my own beer, mead and wine.",
+  ],
+  facts: [
+    { title: "Dad of two" },
+    { title: "MasterChef South Africa", detail: "Contestant, Season 4" },
+    { title: "Diploma in Culinary Arts" },
+    { title: "Home brewer", detail: "Beer, mead and wine" },
+  ],
+};
+
 export const CONTACT = {
   email: "sims.kubeka96@gmail.com",
   phone: "+27 79 933 2336",

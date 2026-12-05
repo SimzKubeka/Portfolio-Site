@@ -22,6 +22,8 @@ Stack: React 18, Vite, Tailwind CSS 3, Framer Motion (only for the in-view and r
 |---|---|
 | All copy and facts | `src/content.js` |
 | First viewport (menu card, photo, CV and contact) | `src/components/Wall.jsx` |
+| About me (family, MasterChef, brewing) | `src/components/About.jsx` |
+| Pane motion (drop-in on load, rise on scroll) | `src/components/Pane.jsx` |
 | UnderCover claim-path diagram | `src/components/ClaimFlow.jsx` |
 | Colours and fonts | `tailwind.config.js`, `src/index.css` |
 | Downloadable CV | `public/Simphiwe_Kubeka_CV.pdf` |
@@ -41,6 +43,7 @@ The CV is the source of truth. When it changes:
 - MultiChoice AI work stays at the CV wording: AI-assisted development, evals, observability, retries and idempotency.
 - LangGraph, LangSmith, Langfuse and the Claude Agent SDK were used in personal and course projects only.
 - No AI claims for employers before MultiChoice.
+- Personal details stay at what Sims confirmed: dad of two (no names or photos of the kids), Diploma in Culinary Arts, MasterChef South Africa Season 4 contestant, brews beer, mead and wine.
 
 ## Deploys
 

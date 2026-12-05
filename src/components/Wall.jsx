@@ -1,51 +1,87 @@
+import PropTypes from "prop-types";
+import { motion } from "framer-motion";
 import { LuDownload, LuMail, LuLinkedin } from "react-icons/lu";
 import portrait from "../assets/sims-portrait.jpg";
 import MenuLine from "./MenuLine";
+import Pane from "./Pane";
 import { CONTACT, CV_URL, PERSON, PROOF } from "../content";
+
+const EASE = [0.16, 1, 0.3, 1];
+
+// Each word of the name rises out of a slot once the card has landed.
+const Word = ({ children, delay }) => (
+  <span className="block overflow-hidden pb-[0.06em]">
+    <motion.span
+      className="block"
+      initial={{ y: "105%" }}
+      animate={{ y: 0, transition: { delay, duration: 0.8, ease: EASE } }}
+    >
+      {children}
+    </motion.span>
+  </span>
+);
+
+Word.propTypes = { children: PropTypes.node.isRequired, delay: PropTypes.number.isRequired };
 
 // First viewport: the menu card and the photo, set as panes in a black glazing wall.
 const Wall = () => (
   <section aria-labelledby="intro-title" className="wall lg:grid-cols-[minmax(0,2.1fr)_minmax(0,1fr)] lg:grid-rows-[1fr_auto]">
-    <div className="pane pane-reveal flex flex-col lg:row-span-2" style={{ "--i": 0 }}>
+    <Pane onLoad i={0} className="flex flex-col lg:row-span-2">
       <p className="flex flex-wrap justify-between gap-x-6 gap-y-1 font-mono text-sm uppercase tracking-wider text-muted">
         <span>{PERSON.location}</span>
         <span className="tabular">8+ years</span>
       </p>
       <h1
         id="intro-title"
-        className="mt-6 font-display text-[clamp(3.25rem,9vw,6rem)] font-extrabold leading-[0.9] tracking-[-0.03em] sm:mt-8"
+        aria-label={PERSON.name}
+        className="mt-6 font-display text-[clamp(3.25rem,9vw,6rem)] font-extrabold leading-[0.9] tracking-[-0.03em] sm:mt-8 sm:flex sm:gap-[0.25em]"
       >
-        Sims Kubeka
+        <Word delay={0.45}>Sims</Word>
+        <Word delay={0.55}>Kubeka</Word>
       </h1>
-      <p className="mt-4 font-display text-[clamp(1.35rem,2.4vw,1.9rem)] font-bold leading-tight">{PERSON.title}</p>
-      <p className="mt-4 max-w-[62ch] text-lg text-ink/85">{PERSON.positioning}</p>
+      <motion.p
+        className="mt-4 font-display text-[clamp(1.35rem,2.4vw,1.9rem)] font-bold leading-tight"
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0, transition: { delay: 0.75, duration: 0.6, ease: EASE } }}
+      >
+        {PERSON.title}
+      </motion.p>
+      <motion.p
+        className="mt-4 max-w-[62ch] text-lg text-ink/85"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1, transition: { delay: 0.9, duration: 0.6 } }}
+      >
+        {PERSON.positioning}
+      </motion.p>
 
       <h2 className="mt-8 border-t-2 border-ink pt-4 font-display text-2xl font-bold sm:mt-10">Proof</h2>
       <ul className="mt-1">
-        {PROOF.map((p) => (
-          <MenuLine key={p.item} {...p} />
+        {PROOF.map((p, idx) => (
+          <MenuLine key={p.item} {...p} onLoad delay={1.0 + idx * 0.12} />
         ))}
       </ul>
-    </div>
+    </Pane>
 
-    <figure className="pane pane-reveal relative !p-0 overflow-hidden" style={{ "--i": 1 }}>
-      <img
+    <Pane as="figure" onLoad i={1} className="relative overflow-hidden !p-0">
+      <motion.img
         src={portrait}
         alt="Sims Kubeka smiling, in a dark suit and bow tie"
         width="520"
         height="520"
         className="aspect-square h-full w-full object-cover lg:aspect-auto lg:max-h-[56vh]"
+        initial={{ scale: 1.14 }}
+        animate={{ scale: 1, transition: { delay: 0.2, duration: 1.6, ease: EASE } }}
       />
-      <figcaption className="sr-only">Sims Kubeka, engineer and chef</figcaption>
-    </figure>
+    </Pane>
 
-    <div className="pane pane-reveal on-cobalt bg-cobalt text-white" style={{ "--i": 2 }}>
+    <Pane onLoad i={2} className="on-cobalt bg-cobalt text-white">
       <a
         href={CV_URL}
         download
-        className="flex items-center justify-between gap-4 border-b-2 border-white/80 pb-3 font-display text-2xl font-bold no-underline hover:border-white"
+        className="group flex items-center justify-between gap-4 border-b-2 border-white/80 pb-3 font-display text-2xl font-bold no-underline hover:border-white"
       >
-        Download CV <LuDownload aria-hidden="true" className="h-6 w-6" />
+        Download CV
+        <LuDownload aria-hidden="true" className="h-6 w-6 transition-transform duration-300 group-hover:translate-y-1" />
       </a>
       <ul className="mt-5 space-y-3 text-lg">
         <li>
@@ -60,7 +96,7 @@ const Wall = () => (
         </li>
       </ul>
       <p className="mt-5 font-mono text-sm uppercase tracking-wide text-white/85">{PERSON.availability}</p>
-    </div>
+    </Pane>
   </section>
 );
 

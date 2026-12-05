@@ -1,6 +1,7 @@
 import { MotionConfig } from "framer-motion";
 import { LuDownload } from "react-icons/lu";
 import Wall from "./components/Wall";
+import About from "./components/About";
 import Work from "./components/Work";
 import Experience from "./components/Experience";
 import Credentials from "./components/Credentials";
@@ -8,6 +9,7 @@ import Contact from "./components/Contact";
 import { CV_URL, PERSON } from "./content";
 
 const NAV = [
+  { href: "#about", label: "About" },
   { href: "#work", label: "Work" },
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
@@ -53,6 +55,7 @@ const App = () => (
 
       <main id="main" className="grid gap-[10px] pb-[10px] sm:gap-[14px] sm:pb-[14px]">
         <Wall />
+        <About />
         <Work />
         <Experience />
         <Credentials />

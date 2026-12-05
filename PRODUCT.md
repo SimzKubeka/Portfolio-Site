@@ -36,6 +36,7 @@ A senior engineer with 8+ years of production web delivery who treats AI as prod
 - Experience: 8+ years (confirmed wording; earliest role Nov 2018).
 - MultiChoice AI work: CV wording only (AI-assisted development, evals, observability, retries and idempotency). No metrics.
 - Projects: UnderCover claims agent (course project, fictional insurer, in progress, no link, no accuracy claims, not deployed); Job Snipper (repo); RandSight (repo + live preview, non-AI engineering-quality project); Sim2Serve and Interview Assessment as earlier work.
+- Personal (confirmed Dec 2026): dad of two (nothing more about the children), Diploma in Culinary Arts, contestant on MasterChef South Africa Season 4, brews beer, mead and wine.
 - Photos: `PEOPLE/cv-assets/photo_suit.jpg`, `photo_serious.jpg` (approved for public use).
 - Contact approved for public: email, phone, LinkedIn, GitHub, Instagram.
 - Absent and must not be fabricated: testimonials, client names beyond employers, AI metrics, deployment claims for course work, AI claims for employers before MultiChoice.

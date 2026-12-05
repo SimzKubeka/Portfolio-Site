@@ -1,6 +1,7 @@
 import PropTypes from "prop-types";
 import { LuArrowUpRight } from "react-icons/lu";
 import ClaimFlow from "./ClaimFlow";
+import Pane from "./Pane";
 import { EARLIER_WORK, PROJECTS, UNDERCOVER } from "../content";
 
 const Stack = ({ items }) => (
@@ -33,13 +34,13 @@ OutLink.propTypes = { href: PropTypes.string.isRequired, children: PropTypes.nod
 
 const Work = () => (
   <section id="work" aria-labelledby="work-title" className="wall lg:grid-cols-2">
-    <div className="pane lg:col-span-2">
+    <Pane className="lg:col-span-2">
       <h2 id="work-title" className="font-display text-4xl font-extrabold tracking-[-0.02em] sm:text-5xl">
         Selected work
       </h2>
-    </div>
+    </Pane>
 
-    <article id="undercover" aria-labelledby="undercover-title" className="pane grid gap-8 lg:col-span-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+    <Pane as="article" i={1} id="undercover" aria-labelledby="undercover-title" className="grid gap-8 lg:col-span-2 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
       <div>
         <h3 id="undercover-title" className="font-display text-3xl font-bold">
           {UNDERCOVER.name}
@@ -52,10 +53,10 @@ const Work = () => (
       <div className="self-center">
         <ClaimFlow />
       </div>
-    </article>
+    </Pane>
 
-    {PROJECTS.map((p) => (
-      <article key={p.id} id={p.id} aria-labelledby={`${p.id}-title`} className="pane flex flex-col">
+    {PROJECTS.map((p, idx) => (
+      <Pane as="article" key={p.id} i={idx} id={p.id} aria-labelledby={`${p.id}-title`} className="flex flex-col">
         <h3 id={`${p.id}-title`} className="font-display text-3xl font-bold">
           {p.name}
         </h3>
@@ -71,10 +72,10 @@ const Work = () => (
             </OutLink>
           ))}
         </p>
-      </article>
+      </Pane>
     ))}
 
-    <div className="pane lg:col-span-2">
+    <Pane className="lg:col-span-2">
       <h3 className="font-display text-2xl font-bold">Earlier frontend work</h3>
       <ul className="mt-3">
         {EARLIER_WORK.map((w) => (
@@ -93,7 +94,7 @@ const Work = () => (
           </li>
         ))}
       </ul>
-    </div>
+    </Pane>
   </section>
 );
 

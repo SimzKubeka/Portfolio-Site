@@ -21,5 +21,5 @@ Type: Bricolage Grotesque (display: name, headings, menu items), Archivo (body),
 - One meaning per colour. Cobalt never decorates.
 - Things not done yet are shown honestly: dashed leader and muted text (CCA-F).
 - The Download CV tab is fixed on every screen: right edge on desktop, bottom-right on mobile.
-- Motion: on load the first three panes brighten in reading order (CSS veil, content visible from the first frame). The UnderCover diagram walks one claim through its path while on screen. Both are off under `prefers-reduced-motion`.
+- Motion (`src/components/Pane.jsx`): on load the three first-viewport panes drop in with a slight tilt and settle on a spring, in reading order; the name rises out of its slot word by word; each proof line slides in and its dotted leader draws across to the status. Further down, panes rise into place as they scroll into view. The UnderCover diagram walks one claim through its path while on screen. `MotionConfig reducedMotion="user"` turns the movement off for people who ask for less motion.
 - Focus: 3px cobalt outline (white on cobalt and black grounds).

@@ -78,24 +78,3 @@
     transition-duration: 0.01ms !important;
   }
 }
-
-/* The one authored moment: on load each pane brightens like glass catching light, in reading order.
-   Content is visible from the first frame; only a dim veil lifts. */
-@media (prefers-reduced-motion: no-preference) {
-  .pane-reveal {
-    position: relative;
-  }
-  .pane-reveal::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: #111111;
-    pointer-events: none;
-    animation: glass-light 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
-    animation-delay: calc(var(--i, 0) * 140ms);
-  }
-}
-@keyframes glass-light {
-  from { opacity: 0.55; }
-  to { opacity: 0; }
-}
