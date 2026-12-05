@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Impeccable working files (decision mocks, question server state)
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/payload-*.json
