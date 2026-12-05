@@ -24,10 +24,10 @@ export const ABOUT = {
     "I also brew my own beer, mead and wine.",
   ],
   facts: [
-    { title: "Dad of two" },
-    { title: "MasterChef South Africa", detail: "Contestant, Season 4" },
-    { title: "Diploma in Culinary Arts" },
-    { title: "Home brewer", detail: "Beer, mead and wine" },
+    { title: "Dad of two", tone: "oxblood" },
+    { title: "MasterChef South Africa", detail: "Contestant, Season 4", tone: "amber" },
+    { title: "Diploma in Culinary Arts", tone: "cobalt" },
+    { title: "Home brewer", detail: "Beer, mead and wine", tone: "bottle" },
   ],
 };
 

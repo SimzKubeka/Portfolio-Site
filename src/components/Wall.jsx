@@ -62,13 +62,13 @@ const Wall = () => (
       </ul>
     </Pane>
 
-    <Pane as="figure" onLoad i={1} className="relative overflow-hidden !p-0">
+    <Pane as="figure" onLoad i={1} className="relative overflow-hidden !p-0 lg:min-h-[22rem]">
       <motion.img
         src={portrait}
         alt="Sims Kubeka smiling, in a dark suit and bow tie"
         width="520"
         height="520"
-        className="aspect-square h-full w-full object-cover lg:aspect-auto lg:max-h-[56vh]"
+        className="aspect-square h-full w-full object-cover object-[50%_25%] lg:absolute lg:inset-0 lg:aspect-auto"
         initial={{ scale: 1.14 }}
         animate={{ scale: 1, transition: { delay: 0.2, duration: 1.6, ease: EASE } }}
       />

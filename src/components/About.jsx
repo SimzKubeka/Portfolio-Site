@@ -2,6 +2,14 @@ import portraitAlt from "../assets/sims-portrait-alt.jpg";
 import Pane from "./Pane";
 import { ABOUT } from "../content";
 
+// Coloured glass for the personal panes. Text colours keep AA contrast on each.
+const TONES = {
+  oxblood: { pane: "bg-oxblood text-white on-dark", detail: "text-white/85" },
+  amber: { pane: "bg-amber text-amber-ink", detail: "text-amber-ink" },
+  cobalt: { pane: "bg-cobalt text-white on-cobalt", detail: "text-white/85" },
+  bottle: { pane: "bg-bottle text-white on-dark", detail: "text-white/85" },
+};
+
 const About = () => (
   <section id="about" aria-labelledby="about-title" className="wall md:grid-cols-2 lg:grid-cols-4">
     <Pane i={0} className="md:col-span-2 lg:col-span-3">
@@ -28,9 +36,9 @@ const About = () => (
     </Pane>
 
     {ABOUT.facts.map((f, idx) => (
-      <Pane key={f.title} i={idx} className="flex min-h-[9rem] flex-col justify-end">
+      <Pane key={f.title} i={idx} className={`flex min-h-[9rem] flex-col justify-end ${TONES[f.tone].pane}`}>
         <p className="font-display text-2xl font-bold leading-tight">{f.title}</p>
-        {f.detail && <p className="mt-1 font-mono text-sm uppercase tracking-wide text-muted">{f.detail}</p>}
+        {f.detail && <p className={`mt-1 font-mono text-sm uppercase tracking-wide ${TONES[f.tone].detail}`}>{f.detail}</p>}
       </Pane>
     ))}
   </section>

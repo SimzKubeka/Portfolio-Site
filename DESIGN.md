@@ -18,7 +18,7 @@ Type: Bricolage Grotesque (display: name, headings, menu items), Archivo (body),
 ## Rules
 
 - Gaps of 10px (mobile) / 14px (sm+) between panes. Square corners. No shadows inside the wall; only the floating CV tab has one.
-- One meaning per colour. Cobalt never decorates.
+- One meaning per colour. Cobalt never decorates. The exception is the About me fact panes, which are coloured glass by request: oxblood `#7A1F2B` (dad of two), amber (MasterChef), cobalt (the diploma, a credential), bottle green `#2E5A3E` (brewing). White text on oxblood, cobalt and bottle; amber-ink on amber.
 - Things not done yet are shown honestly: dashed leader and muted text (CCA-F).
 - The Download CV tab is fixed on every screen: right edge on desktop, bottom-right on mobile.
 - Motion (`src/components/Pane.jsx`): on load the three first-viewport panes drop in with a slight tilt and settle on a spring, in reading order; the name rises out of its slot word by word; each proof line slides in and its dotted leader draws across to the status. Further down, panes rise into place as they scroll into view. The UnderCover diagram walks one claim through its path while on screen. `MotionConfig reducedMotion="user"` turns the movement off for people who ask for less motion.

@@ -11,6 +11,8 @@ export default {
         muted: "#4A5258",
         cobalt: { DEFAULT: "#1F4FD1", deep: "#1840AE" },
         amber: { DEFAULT: "#D98E1F", ink: "#2A1A04" },
+        oxblood: "#7A1F2B",
+        bottle: "#2E5A3E",
       },
       fontFamily: {
         display: ['"Bricolage Grotesque Variable"', "Archivo", "sans-serif"],
