@@ -2,6 +2,7 @@
 // Update the CV first, then this file.
 
 export const CV_URL = "/Simphiwe_Kubeka_CV.pdf";
+export const CV_META = "PDF, 240 KB"; // update if the CV file changes
 
 export const PERSON = {
   name: "Sims Kubeka",

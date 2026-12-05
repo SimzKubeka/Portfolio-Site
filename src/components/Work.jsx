@@ -2,6 +2,8 @@ import PropTypes from "prop-types";
 import { LuArrowUpRight } from "react-icons/lu";
 import ClaimFlow from "./ClaimFlow";
 import Pane from "./Pane";
+import NewTab from "./NewTab";
+import { EXTERNAL } from "../external";
 import { EARLIER_WORK, PROJECTS, UNDERCOVER } from "../content";
 
 const Stack = ({ items }) => (
@@ -25,9 +27,14 @@ const Points = ({ points }) => (
 Points.propTypes = { points: PropTypes.arrayOf(PropTypes.string).isRequired };
 
 const OutLink = ({ href, children }) => (
-  <a href={href} className="inline-flex items-center gap-1 font-bold text-cobalt underline decoration-cobalt/40 hover:decoration-cobalt">
+  <a
+    href={href}
+    {...EXTERNAL}
+    className="inline-flex min-h-[48px] items-center gap-1 font-bold text-cobalt underline decoration-cobalt/40 hover:decoration-cobalt"
+  >
     {children}
     <LuArrowUpRight aria-hidden="true" className="h-4 w-4" />
+    <NewTab />
   </a>
 );
 OutLink.propTypes = { href: PropTypes.string.isRequired, children: PropTypes.node.isRequired };

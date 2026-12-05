@@ -13,7 +13,7 @@
     background: theme("colors.bar");
     color: theme("colors.ink");
     scroll-behavior: smooth;
-    scroll-padding-top: 1rem;
+    scroll-padding-top: 4rem;
     scrollbar-color: theme("colors.cobalt.DEFAULT") theme("colors.bar");
     -webkit-text-size-adjust: 100%;
   }

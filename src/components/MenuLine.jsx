@@ -1,5 +1,6 @@
 import PropTypes from "prop-types";
 import { motion } from "framer-motion";
+import { LuArrowDown } from "react-icons/lu";
 
 const toneClass = {
   verified: "text-cobalt",
@@ -23,6 +24,12 @@ const MenuLine = ({ item, note, status, tone = "plain", href, delay = 0, onLoad 
       <span className={`font-display text-lg font-semibold leading-snug sm:text-xl ${next ? "text-muted" : ""}`}>
         {item}
         {note && <span className="ml-2 align-middle font-sans text-sm font-medium text-muted">{note}</span>}
+        {href && (
+          <LuArrowDown
+            aria-hidden="true"
+            className="ml-1.5 inline h-4 w-4 align-[-0.1em] text-muted transition-transform duration-300 group-hover:translate-y-0.5 group-hover:text-cobalt"
+          />
+        )}
       </span>
       <motion.span
         aria-hidden="true"
@@ -46,7 +53,7 @@ const MenuLine = ({ item, note, status, tone = "plain", href, delay = 0, onLoad 
       variants={{ hidden: { opacity: 0, y: 10 }, shown: { opacity: 1, y: 0, transition: { delay, duration: 0.5, ease: EASE } } }}
     >
       {href ? (
-        <a href={href} className={`${row} no-underline transition-colors hover:text-cobalt`}>
+        <a href={href} className={`${row} group min-h-[48px] no-underline transition-colors hover:text-cobalt`}>
           {body}
         </a>
       ) : (

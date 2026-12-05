@@ -3,8 +3,11 @@ import { motion } from "framer-motion";
 import { LuDownload, LuMail, LuLinkedin } from "react-icons/lu";
 import portrait from "../assets/sims-portrait.jpg";
 import MenuLine from "./MenuLine";
+import CopyEmail from "./CopyEmail";
+import NewTab from "./NewTab";
+import { EXTERNAL } from "../external";
 import Pane from "./Pane";
-import { CONTACT, CV_URL, PERSON, PROOF } from "../content";
+import { CONTACT, CV_META, CV_URL, PERSON, PROOF } from "../content";
 
 const EASE = [0.16, 1, 0.3, 1];
 
@@ -29,7 +32,7 @@ const Wall = () => (
     <Pane onLoad i={0} className="flex flex-col lg:row-span-2">
       <p className="flex flex-wrap justify-between gap-x-6 gap-y-1 font-mono text-sm uppercase tracking-wider text-muted">
         <span>{PERSON.location}</span>
-        <span className="tabular">8+ years</span>
+        <span className="tabular">8+ years in software</span>
       </p>
       <h1
         id="intro-title"
@@ -80,22 +83,27 @@ const Wall = () => (
         download
         className="group flex items-center justify-between gap-4 border-b-2 border-white/80 pb-3 font-display text-2xl font-bold no-underline hover:border-white"
       >
-        Download CV
+        <span>
+          Download CV
+          <span className="block font-mono text-sm font-medium uppercase tracking-wide text-white/85">{CV_META}</span>
+        </span>
         <LuDownload aria-hidden="true" className="h-6 w-6 transition-transform duration-300 group-hover:translate-y-1" />
       </a>
-      <ul className="mt-5 space-y-3 text-lg">
-        <li>
-          <a href={`mailto:${CONTACT.email}`} className="inline-flex items-center gap-3 underline decoration-white/50 hover:decoration-white">
+      <ul className="mt-3 text-lg">
+        <li className="flex flex-wrap items-center gap-x-6">
+          <a href={`mailto:${CONTACT.email}`} className="inline-flex min-h-[48px] items-center gap-3 underline decoration-white/50 hover:decoration-white">
             <LuMail aria-hidden="true" className="h-5 w-5" /> Email me
           </a>
+          <CopyEmail />
         </li>
         <li>
-          <a href={CONTACT.linkedin} className="inline-flex items-center gap-3 underline decoration-white/50 hover:decoration-white">
+          <a href={CONTACT.linkedin} {...EXTERNAL} className="inline-flex min-h-[48px] items-center gap-3 underline decoration-white/50 hover:decoration-white">
             <LuLinkedin aria-hidden="true" className="h-5 w-5" /> LinkedIn
+            <NewTab />
           </a>
         </li>
       </ul>
-      <p className="mt-5 font-mono text-sm uppercase tracking-wide text-white/85">{PERSON.availability}</p>
+      <p className="mt-3 font-mono text-sm uppercase tracking-wide text-white/85">{PERSON.availability}</p>
     </Pane>
   </section>
 );

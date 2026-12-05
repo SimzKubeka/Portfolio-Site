@@ -24,7 +24,11 @@ Stack: React 18, Vite, Tailwind CSS 3, Framer Motion (pane drop-in and scroll mo
 | First viewport (menu card, photo, CV and contact) | `src/components/Wall.jsx` |
 | About me (family, MasterChef, brewing) | `src/components/About.jsx` |
 | Pane motion (drop-in on load, rise on scroll) | `src/components/Pane.jsx` |
-| UnderCover claim-path diagram | `src/components/ClaimFlow.jsx` |
+| UnderCover claim-path diagram (stops after two passes, pausable) | `src/components/ClaimFlow.jsx` |
+| Copy-email button with feedback | `src/components/CopyEmail.jsx` |
+| New-tab link props and screen-reader note | `src/external.js`, `src/components/NewTab.jsx` |
+| Sticky nav and current-section highlight | `src/App.jsx` |
+| UX audit (map, findings, roadmap) | `docs/ux/` |
 | Colours and fonts | `tailwind.config.js`, `src/index.css` |
 | Downloadable CV | `public/Simphiwe_Kubeka_CV.pdf` |
 | Product facts and rules | `PRODUCT.md` |
